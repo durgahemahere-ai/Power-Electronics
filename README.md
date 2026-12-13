@@ -1,6 +1,5 @@
 
 # Experiment 4: Half-Wave and Full-Wave Rectifiers and Zener Diode Voltage Regulator
-
 ## Aim:
 1. To construct and study the characteristics of half-wave and full-wave rectifiers with and without filters.
 2. To calculate the ripple factor and rectification efficiency of half-wave and full-wave rectifiers.
